@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog-devmirza.vercel.app.ico",
     "slug": "blog",
     "status": "down",
-    "uptime": "35.38%",
+    "uptime": "35.35%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 2664,
-    "timeDay": 2282,
-    "timeWeek": 2393,
-    "timeMonth": 2379,
-    "timeYear": 2597,
+    "time": 2663,
+    "timeDay": 2361,
+    "timeWeek": 2389,
+    "timeMonth": 2367,
+    "timeYear": 2594,
     "dailyMinutesDown": {
-      "2026-12-08": 577,
+      "2026-12-09": 559,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -379,8 +380,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -389,18 +389,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/devmirza-blog-backend-production.up.railway.app.ico",
     "slug": "blog-backend-netlify",
     "status": "down",
-    "uptime": "2.72%",
+    "uptime": "2.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 180,
-    "timeDay": 58,
-    "timeWeek": 113,
-    "timeMonth": 105,
+    "time": 179,
+    "timeDay": 89,
+    "timeWeek": 118,
+    "timeMonth": 102,
     "timeYear": 174,
     "dailyMinutesDown": {
-      "2026-12-08": 577,
+      "2026-12-09": 559,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -763,8 +764,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/devmirza-blog-zaid-maker.koyeb.app.ico",
     "slug": "blog-backend",
     "status": "down",
-    "uptime": "36.52%",
+    "uptime": "36.49%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 215,
-    "timeDay": 32,
-    "timeWeek": 81,
-    "timeMonth": 77,
-    "timeYear": 195,
+    "timeDay": 91,
+    "timeWeek": 86,
+    "timeMonth": 76,
+    "timeYear": 194,
     "dailyMinutesDown": {
-      "2026-12-08": 577,
+      "2026-12-09": 559,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1147,8 +1148,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]
