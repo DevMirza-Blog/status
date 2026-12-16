@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog-devmirza.vercel.app.ico",
     "slug": "blog",
     "status": "down",
-    "uptime": "35.18%",
+    "uptime": "35.17%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 2657,
-    "timeDay": 2235,
-    "timeWeek": 2346,
-    "timeMonth": 2369,
-    "timeYear": 2584,
+    "timeDay": 2385,
+    "timeWeek": 2371,
+    "timeMonth": 2374,
+    "timeYear": 2583,
     "dailyMinutesDown": {
-      "2026-12-15": 1083,
+      "2026-12-16": 653,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -379,8 +380,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -395,12 +395,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 176,
-    "timeDay": 37,
-    "timeWeek": 71,
-    "timeMonth": 96,
+    "timeDay": 103,
+    "timeWeek": 82,
+    "timeMonth": 99,
     "timeYear": 172,
     "dailyMinutesDown": {
-      "2026-12-15": 1083,
+      "2026-12-16": 653,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -763,8 +764,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/devmirza-blog-zaid-maker.koyeb.app.ico",
     "slug": "blog-backend",
     "status": "down",
-    "uptime": "36.32%",
+    "uptime": "36.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 213,
-    "timeDay": 60,
-    "timeWeek": 65,
-    "timeMonth": 71,
-    "timeYear": 191,
+    "timeDay": 85,
+    "timeWeek": 68,
+    "timeMonth": 73,
+    "timeYear": 190,
     "dailyMinutesDown": {
-      "2026-12-15": 1083,
+      "2026-12-16": 653,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1147,8 +1148,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   }
 ]
