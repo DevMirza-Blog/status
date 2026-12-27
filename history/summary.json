@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog-devmirza.vercel.app.ico",
     "slug": "blog",
     "status": "down",
-    "uptime": "34.91%",
+    "uptime": "34.89%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 2645,
-    "timeDay": 2244,
-    "timeWeek": 2313,
-    "timeMonth": 2361,
-    "timeYear": 2568,
+    "time": 2644,
+    "timeDay": 2424,
+    "timeWeek": 2338,
+    "timeMonth": 2365,
+    "timeYear": 2566,
     "dailyMinutesDown": {
-      "2026-12-26": 263,
+      "2026-12-27": 241,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -379,8 +380,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -395,12 +395,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 172,
-    "timeDay": 23,
-    "timeWeek": 99,
-    "timeMonth": 98,
+    "timeDay": 163,
+    "timeWeek": 110,
+    "timeMonth": 99,
     "timeYear": 170,
     "dailyMinutesDown": {
-      "2026-12-26": 263,
+      "2026-12-27": 241,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -763,8 +764,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   },
   {
@@ -773,18 +773,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/devmirza-blog-zaid-maker.koyeb.app.ico",
     "slug": "blog-backend",
     "status": "down",
-    "uptime": "36.04%",
+    "uptime": "36.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 210,
-    "timeDay": 32,
-    "timeWeek": 79,
-    "timeMonth": 75,
+    "time": 209,
+    "timeDay": 48,
+    "timeWeek": 70,
+    "timeMonth": 73,
     "timeYear": 186,
     "dailyMinutesDown": {
-      "2026-12-26": 263,
+      "2026-12-27": 241,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -1147,8 +1148,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   }
 ]
